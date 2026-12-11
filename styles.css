@@ -78,3 +78,12 @@ aside.sidebar nav.side-nav a:focus{
     padding:6px 10px!important;
   }
 }
+
+/* Consistent recognizable contact icons */
+.contact-section .contact-icon svg{display:block;width:17px;height:17px;fill:currentColor;stroke:none}
+.contact-section .location-icon svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.contact-section .phone-icon svg{width:16px;height:16px}
+.contact-section .linkedin-icon{background:none;padding:0;color:#58a0ff}
+.contact-section .linkedin-icon svg{width:17px;height:17px}
+.contact-section .github-icon{border:0;width:18px;height:18px;line-height:normal;margin:0;color:#58a0ff}
+.contact-section .github-icon svg{width:18px;height:18px}
