@@ -138,3 +138,7 @@ aside.sidebar nav.side-nav a:focus{
   .summary h2{font-size:21px!important}
   .summary p:not(.eyebrow){font-size:15px!important;line-height:1.6!important}
 }
+
+/* Ensure no decorative corner circles appear in the profile card */
+.summary::before,
+.summary::after{content:none!important;display:none!important;background:none!important;box-shadow:none!important}
