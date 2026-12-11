@@ -11,3 +11,15 @@
 @media(max-width:1050px){.portfolio{grid-template-columns:310px minmax(0,1fr)}.sidebar{padding:32px 22px}.content{padding:35px 30px}.focus-grid{grid-template-columns:1fr}}
 @media(max-width:720px){.portfolio{display:block;margin:0;border-radius:0}.sidebar{padding:30px 22px}.content{padding:27px 18px}.project-grid{grid-template-columns:1fr}.summary{padding:24px 21px}.summary:after{opacity:.5}.identity h1{font-size:27px}.content section{margin-bottom:36px}.focus-grid{grid-template-columns:1fr}.side-nav{max-width:360px;margin-left:auto;margin-right:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project{transition:none}.project:hover{transform:none}}
+
+/* Contact block: compact, icon-led layout */
+.contact-section{margin-top:25px}
+.contact-section h2{font-size:12px;letter-spacing:2px;margin-bottom:18px}
+.contact-section .contact-row{display:flex;align-items:center;gap:13px;margin:0 0 14px;font-size:14px;line-height:1.5;color:#dce9fa;text-decoration:none;min-width:0}
+.contact-section .contact-row>span:last-child{min-width:0;overflow-wrap:anywhere}
+.contact-section p.contact-row{margin:0 0 14px}
+.contact-section .contact-icon{flex:0 0 18px;width:18px;text-align:center;color:#58a0ff;font-size:16px;font-weight:800;line-height:1}
+.contact-section .linkedin-icon{font-size:13px;background:#58a0ff;color:#101a30;border-radius:3px;padding:2px 1px}
+.contact-section .github-icon{font-size:13px;border:2px solid #58a0ff;border-radius:50%;width:14px;height:14px;line-height:10px;margin:0 2px}
+.contact-section .contact-row:hover{color:#80d8e6}
+@media(max-width:720px){.contact-section .contact-row{font-size:14px;margin-bottom:13px}}
