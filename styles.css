@@ -142,3 +142,14 @@ aside.sidebar nav.side-nav a:focus{
 /* Ensure no decorative corner circles appear in the profile card */
 .summary::before,
 .summary::after{content:none!important;display:none!important;background:none!important;box-shadow:none!important}
+
+/* Further reduce profile card size */
+.summary{padding:24px 30px!important;border-radius:22px!important}
+.summary .eyebrow{font-size:10px!important;margin-bottom:8px!important}
+.summary h2{font-size:21px!important;line-height:1.25!important;margin-bottom:9px!important}
+.summary p:not(.eyebrow){font-size:15px!important;line-height:1.55!important}
+@media(max-width:720px){
+  .summary{padding:19px 18px!important}
+  .summary h2{font-size:19px!important}
+  .summary p:not(.eyebrow){font-size:13px!important;line-height:1.5!important}
+}
