@@ -168,3 +168,8 @@ aside.sidebar nav.side-nav a:focus{
 .project-title-icon{color:#397cff!important}
 .project-title-icon svg{width:34px!important;height:34px!important;fill:currentColor!important}
 @media(max-width:720px){.project-title-icon svg{width:29px!important;height:29px!important}}
+
+/* Match the reference briefcase and add a developer workstation icon */
+.section-title-icon svg{width:36px!important;height:36px!important;fill:#397cff!important}
+.focus-title-icon svg{width:36px!important;height:36px!important;fill:#397cff!important}
+@media(max-width:720px){.section-title-icon svg,.focus-title-icon svg{width:30px!important;height:30px!important}}
