@@ -106,3 +106,35 @@ aside.sidebar nav.side-nav a:focus{
   .summary h2{font-size:22px!important}
   .summary p:not(.eyebrow){font-size:13px!important;line-height:1.65!important}
 }
+
+/* Profile card proportions based on the supplied reference */
+.summary{
+  padding:32px 40px!important;
+  border-radius:28px!important;
+  min-height:0!important;
+  background:linear-gradient(110deg,#f1f7ff 0%,#fff 100%)!important;
+  border:1px solid #dce8f8!important;
+  box-shadow:none!important;
+}
+.summary:after{display:none!important}
+.summary h2{
+  font-size:24px!important;
+  line-height:1.3!important;
+  margin:0 0 12px!important;
+  letter-spacing:-.25px!important;
+}
+.summary p:not(.eyebrow){
+  max-width:none!important;
+  font-size:18px!important;
+  line-height:1.6!important;
+  margin:0!important;
+}
+.summary .eyebrow{
+  font-size:11px!important;
+  margin:0 0 12px!important;
+}
+@media(max-width:720px){
+  .summary{padding:23px 22px!important;border-radius:22px!important}
+  .summary h2{font-size:21px!important}
+  .summary p:not(.eyebrow){font-size:15px!important;line-height:1.6!important}
+}
