@@ -70,24 +70,40 @@
     <section id="projects">
       <h2 class="section-title-with-icon"><span class="section-title-icon project-title-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3.5A2.5 2.5 0 0 1 6.5 1h4.2a2.5 2.5 0 0 1 1.77.73l1.5 1.5c.19.19.44.3.71.3h2.82A2.5 2.5 0 0 1 20 6v1H4V3.5ZM3 8.5h18v10A2.5 2.5 0 0 1 18.5 21h-13A2.5 2.5 0 0 1 3 18.5v-10Zm7.1 3.1-2.3 2.4a.7.7 0 0 0 0 1l2.3 2.4 1.1-1.1-1.8-1.8 1.8-1.8-1.1-1.1Zm3.8 5.8 1.1 1.1 2.3-2.4a.7.7 0 0 0 0-1L15 12.7l-1.1 1.1 1.8 1.8-1.8 1.8Z"/></svg></span>Featured Projects</h2>
       <article class="project featured">
-        <div class="project-heading"><p class="project-label">01 / VOICE AI · INTERVIEW AUTOMATION</p><span class="project-symbol">01</span></div>
+        <div class="project-heading"><p class="project-label">VOICE AI · FULL-STACK APPLICATION</p><span class="project-symbol">01</span></div>
         <h3>Vox Interview AI</h3>
-        <p class="stack">Python <i>·</i> REST APIs <i>·</i> NLP <i>·</i> MySQL</p>
-        <p>A voice-based mock interview platform designed to support interview practice through AI-assisted question generation and answer evaluation.</p>
-        <ul><li>Built application workflows for interview sessions and question handling.</li><li>Integrated AI-assisted feedback and resume-scoring capabilities.</li><li>Used backend APIs and database persistence to manage interview data.</li></ul>
+        <p class="stack">React · TypeScript · Node.js · Express · PostgreSQL · OpenAI</p>
+        <p>A full-stack interview simulator that lets users practise through voice conversations with an AI interviewer and receive structured feedback.</p>
+        <ul>
+          <li>Built voice-interview flows with real-time WebSocket communication and speech transcription.</li>
+          <li>Integrated AI-generated interview questions and feedback covering strengths, weaknesses and areas to improve.</li>
+          <li>Implemented user authentication and interview-history features, with PostgreSQL persistence through Prisma.</li>
+        </ul>
         <a href="https://github.com/Niharikakamminana/Vox-Interview-Ai" target="_blank" rel="noreferrer">View source code <span>↗</span></a>
       </article>
       <div class="project-grid">
         <article class="project">
-          <div class="project-heading"><p class="project-label">02 / MACHINE LEARNING</p><span class="project-symbol">02</span></div>
-          <h3>SmartTicket AI</h3><p class="stack">Python <i>·</i> FastAPI <i>·</i> PostgreSQL <i>·</i> Scikit-learn</p>
-          <p>A support-ticket classification project using TF-IDF and Linear SVC, with asynchronous processing and cloud storage components.</p>
+          <div class="project-heading"><p class="project-label">MACHINE LEARNING · CLOUD PROCESSING</p><span class="project-symbol">02</span></div>
+          <h3>SmartTicket AI</h3>
+          <p class="stack">Python · FastAPI · Streamlit · scikit-learn · AWS SQS · AWS S3</p>
+          <p>An asynchronous support-ticket classification system that predicts ticket categories and issue types using machine learning.</p>
+          <ul>
+            <li>Built a TF-IDF and LinearSVC classification pipeline for category and issue-type prediction.</li>
+            <li>Connected FastAPI ticket submission to an AWS SQS worker for background processing.</li>
+            <li>Used AWS S3 for model-artifact storage and Streamlit for ticket submission and history.</li>
+          </ul>
           <a href="https://github.com/Niharikakamminana/Smart-ticket-ai" target="_blank" rel="noreferrer">View source code <span>↗</span></a>
         </article>
         <article class="project">
-          <div class="project-heading"><p class="project-label">03 / BACKEND APIs</p><span class="project-symbol">03</span></div>
-          <h3>Classroom Champion</h3><p class="stack">Python <i>·</i> FastAPI <i>·</i> SQLAlchemy <i>·</i> Docker</p>
-          <p>A classroom management backend with authentication, classroom and assignment workflows, database migrations, and tests.</p>
+          <div class="project-heading"><p class="project-label">BACKEND FOUNDATION · API & DATABASE</p><span class="project-symbol">03</span></div>
+          <h3>SIM Classroom Companion</h3>
+          <p class="stack">Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker</p>
+          <p>A classroom-coordination project currently focused on establishing a reliable backend foundation.</p>
+          <ul>
+            <li>Set up FastAPI application configuration and PostgreSQL database connectivity.</li>
+            <li>Added health and database-readiness endpoints.</li>
+            <li>Configured Docker-based local PostgreSQL and a starter backend test suite.</li>
+          </ul>
           <a href="https://github.com/Niharikakamminana/classroom-champion" target="_blank" rel="noreferrer">View source code <span>↗</span></a>
         </article>
       </div>
