@@ -203,3 +203,17 @@ footer{font-size:10px!important}
   .content li{font-size:12px!important}
   .sidebar .identity h1{font-size:25px!important}
 }
+
+
+/* Add balanced outer spacing on both sides of the portfolio */
+.portfolio{
+  width:calc(100% - 56px);
+  max-width:1400px;
+  margin:24px auto;
+}
+@media(max-width:720px){
+  .portfolio{
+    width:100%;
+    margin:0;
+  }
+}
