@@ -95,3 +95,14 @@ aside.sidebar nav.side-nav a:focus{
 .contact-section .phone-icon svg{width:18px;height:18px}
 .contact-section .linkedin-icon svg{width:18px;height:18px;fill:currentColor}
 .contact-section .github-icon svg{width:19px;height:19px;fill:currentColor}
+
+/* Reduce profile card typography and spacing */
+.summary{padding:27px 30px!important}
+.summary h2{font-size:clamp(23px,2.3vw,30px)!important;line-height:1.25!important;margin-bottom:12px!important}
+.summary p:not(.eyebrow){font-size:14px!important;line-height:1.7!important}
+.summary .eyebrow{font-size:10px!important;margin-bottom:8px!important}
+@media(max-width:720px){
+  .summary{padding:21px 18px!important}
+  .summary h2{font-size:22px!important}
+  .summary p:not(.eyebrow){font-size:13px!important;line-height:1.65!important}
+}
