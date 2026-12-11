@@ -163,3 +163,8 @@ aside.sidebar nav.side-nav a:focus{
 .section-title-icon{width:34px!important;height:34px!important;flex-basis:34px!important;color:#397cff!important;filter:drop-shadow(0 2px 2px rgba(57,124,255,.12))}
 .section-title-icon svg{width:34px!important;height:34px!important;fill:currentColor!important}
 @media(max-width:720px){.section-title-icon,.section-title-icon svg{width:29px!important;height:29px!important}.section-title-icon{flex-basis:29px!important}}
+
+/* Projects heading icon sizing and alignment */
+.project-title-icon{color:#397cff!important}
+.project-title-icon svg{width:34px!important;height:34px!important;fill:currentColor!important}
+@media(max-width:720px){.project-title-icon svg{width:29px!important;height:29px!important}}
