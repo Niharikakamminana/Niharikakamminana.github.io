@@ -173,3 +173,33 @@ aside.sidebar nav.side-nav a:focus{
 .section-title-icon svg{width:36px!important;height:36px!important;fill:#397cff!important}
 .focus-title-icon svg{width:36px!important;height:36px!important;fill:#397cff!important}
 @media(max-width:720px){.section-title-icon svg,.focus-title-icon svg{width:30px!important;height:30px!important}}
+
+/* Global typography scale: slightly smaller and more compact throughout */
+body{font-size:14px!important;line-height:1.6!important}
+.sidebar .identity h1{font-size:27px!important}
+.sidebar .role{font-size:12px!important}
+.side-section h2{font-size:11px!important}
+.side-section h3{font-size:12px!important}
+.side-section p,.side-section a{font-size:12px!important}
+.pills span{font-size:10px!important;padding:4px 9px!important}
+.side-nav a{font-size:10px!important}
+.content h2{font-size:clamp(21px,2.1vw,28px)!important;line-height:1.25!important}
+.content h3{font-size:16px!important}
+.content p:not(.eyebrow){font-size:13px!important;line-height:1.65!important}
+.content li{font-size:12px!important;line-height:1.6!important}
+.eyebrow{font-size:10px!important}
+.date{font-size:11px!important}
+.type-tag,.project-label{font-size:9px!important}
+.stack{font-size:10px!important}
+.project>a,.summary-links a,.contact-button{font-size:12px!important}
+.focus-grid h3{font-size:13px!important}
+.focus-grid p{font-size:11px!important}
+footer{font-size:10px!important}
+@media(max-width:720px){
+  body{font-size:13px!important}
+  .content h2{font-size:21px!important}
+  .content h3{font-size:15px!important}
+  .content p:not(.eyebrow){font-size:12px!important}
+  .content li{font-size:12px!important}
+  .sidebar .identity h1{font-size:25px!important}
+}
